@@ -1,6 +1,8 @@
 
 # 🏴
 
+I want to work on technology that undercuts monopolies. If you do too, let's hang! You can lurk my repos to find my email/XMPP addresses.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.lovesykun.cn/api?theme=onedark&username=kousu&show_icons=true&include_all_commits=true&show=reviews%2Cdiscussions_answered&rank_icon=percentile&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR">
   <img src="https://github-readme-stats.lovesykun.cn/api?username=yujincheng08&show_icons=true&include_all_commits=true&show=reviews%2Cdiscussions_answered&rank_icon=percentile&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR">
